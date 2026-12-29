@@ -120,7 +120,7 @@ Software Developer passionate about building clean, reliable, and scalable appli
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=lokesh1725&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8"/>
+  <img src="https://trophy.ryglcloud.net/?username=lokesh1725&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=8"/>
 </p>
 
 ---
@@ -128,8 +128,8 @@ Software Developer passionate about building clean, reliable, and scalable appli
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lokesh1725&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokesh1725&layout=compact&theme=tokyonight" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lokesh1725&theme=tokyonight" height="180"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lokesh1725&theme=tokyonight" height="180"/>
 </p>
 
 <p align="center">
@@ -209,4 +209,3 @@ Software Developer passionate about building clean, reliable, and scalable appli
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:5B86E5&height=120&section=footer"/>
 </p>
-that mage is not visiblr in this overview
