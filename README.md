@@ -102,6 +102,8 @@ Software Developer passionate about building clean, reliable, and scalable appli
 
 |                                                Project                                                | Description                                            | Stack                              |
 | :---------------------------------------------------------------------------------------------------: | :----------------------------------------------------- | :--------------------------------- |
+| 🔐 [LokeshOS](https://github.com/lokesh1725/LokeshOS) | Security-focused Linux OS prototype with encrypted storage, PIN login and sandboxed apps | C · Shell · Linux |
+| 🤖 [JARVIS](https://github.com/lokesh1725/JARVIS) | AI voice assistant for Ubuntu with desktop automation, in English, Tamil and Tanglish | Python · OpenAI API · SQLite |
 |              🎓 [Smart Student Portal](https://github.com/lokesh1725/SmartStudentPortal)              | Responsive student management portal with modern UI    | React.js · JavaScript · HTML · CSS |
 |                        ⚡ [EV Website](https://github.com/lokesh1725/daily-work/tree/main/ev-website)                       | Modern Electric Vehicle website showcasing EV products | HTML · CSS · JavaScript            |
 |               🍽️ [Restaurant Website](https://github.com/lokesh1725/daily-work/tree/main/restaurant-website)              | Responsive restaurant website with attractive design   | HTML · CSS · JavaScript            |
